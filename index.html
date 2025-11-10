@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aman — Divi & WordPress Portfolio</title>
+  <meta name="description" content="Divi & WordPress Developer portfolio by Aman. A curated list of live projects built with Divi." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;      /* slate-900 */
+      --card:#0b1227;    /* deep card */
+      --text:#e2e8f0;    /* slate-200 */
+      --muted:#94a3b8;   /* slate-400 */
+      --accent:#38bdf8;  /* sky-400 */
+      --accent2:#a78bfa; /* violet-400 */
+      --ring:#1e293b;    /* slate-800 */
+      --success:#22c55e; /* green-500 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1023 0%,#0f172a 100%);color:var(--text);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:24px;border:1px solid var(--ring);border-radius:16px;background:radial-gradient(1200px 600px at 10% -20%,rgba(56,189,248,.15),transparent 65%),radial-gradient(1000px 600px at 110% 10%,rgba(167,139,250,.12),transparent 60%),var(--card);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .title{display:flex;gap:16px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:14px;border:1px solid var(--ring);background:linear-gradient(135deg,#1f2937,#0b1227)}
+    h1{margin:0;font-size:1.6rem;letter-spacing:.2px}
+    .subtitle{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+    .contact{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;border:1px solid var(--ring);background:rgba(15,23,42,.6);color:var(--text);text-decoration:none;transition:.2s}
+    .btn:hover{transform:translateY(-1px);border-color:#334155}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.35);color:#e0f2fe;font-weight:600;font-size:.85rem}
+    main{margin-top:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+    @media (max-width: 900px){main{grid-template-columns:1fr}}
+    .card{border:1px solid var(--ring);border-radius:16px;background:var(--card);padding:20px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    @media (max-width: 700px){.grid{grid-template-columns:1fr}}
+    .project{padding:16px;border:1px solid #13213a;border-radius:14px;background:linear-gradient(180deg,rgba(30,41,59,.35),rgba(2,6,23,.35));display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .project a{font-weight:600;overflow-wrap:anywhere}
+    .chip{font-size:.75rem;color:var(--muted);border:1px dashed #334155;border-radius:999px;padding:4px 10px;white-space:nowrap}
+    .note{color:var(--muted);font-size:.92rem}
+    footer{margin:28px 0 8px;text-align:center;color:#7c8aa1;font-size:.85rem}
+    .kicker{font-weight:700;letter-spacing:.08em;font-size:.78rem;color:#a5b4fc;text-transform:uppercase}
+    .callout{border:1px solid #23314f;background:linear-gradient(180deg,rgba(99,102,241,.07),rgba(2,6,23,.3));padding:16px;border-radius:14px;color:#c7d2fe}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title">
+        <div class="avatar" aria-hidden="true"></div>
+        <div>
+          <h1>Aman — Divi & WordPress Developer</h1>
+          <p class="subtitle">Specialist in Divi 4/5, custom layouts, performance tuning, and pixel‑perfect UI.</p>
+        </div>
+      </div>
+      <div class="contact">
+        <a class="btn" href="mailto:amansaifi0019@gmail.com">Email</a>
+        <a class="btn" href="tel:+916395543772">Call</a>
+        <a class="btn" href="https://amannex.me/" target="_blank" rel="noopener">Portfolio</a>
+        <span class="badge">Open to full‑time remote</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="kicker">Projects</div>
+        <h2 style="margin:8px 0 12px">Selected Work (Live)</h2>
+        <div class="grid">
+          <div class="project"><a href="http://webwallah.in/" target="_blank" rel="noopener">webwallah.in</a><span class="chip">Agency</span></div>
+          <div class="project"><a href="https://thailand.vaadiyanluxury.com/" target="_blank" rel="noopener">thailand.vaadiyanluxury.com</a><span class="chip">Travel</span></div>
+          <div class="project"><a href="https://vaadiyanluxury.com/" target="_blank" rel="noopener">vaadiyanluxury.com</a><span class="chip">Luxury</span></div>
+          <div class="project"><a href="https://tilaknagarspecialityclinic.com/" target="_blank" rel="noopener">tilaknagarspecialityclinic.com</a><span class="chip">Healthcare</span></div>
+          <div class="project"><a href="https://shivanshoverseas.co.in/" target="_blank" rel="noopener">shivanshoverseas.co.in</a><span class="chip">Export</span></div>
+          <div class="project"><a href="https://preetijd.com/" target="_blank" rel="noopener">preetijd.com</a><span class="chip">Personal</span></div>
+          <div class="project"><a href="https://palanam.com/" target="_blank" rel="noopener">palanam.com</a><span class="chip">Food</span></div>
+          <div class="project"><a href="https://nestigoholidayhomes.com/" target="_blank" rel="noopener">nestigoholidayhomes.com</a><span class="chip">Hospitality</span></div>
+          <div class="project"><a href="https://mostlynri.com/" target="_blank" rel="noopener">mostlynri.com</a><span class="chip">Media</span></div>
+          <div class="project"><a href="https://jnvstprep.com/" target="_blank" rel="noopener">jnvstprep.com</a><span class="chip">Education</span></div>
+          <div class="project"><a href="https://iniglobex.com/" target="_blank" rel="noopener">iniglobex.com</a><span class="chip">Logistics</span></div>
+          <div class="project"><a href="https://hawkeyesecurityltd.co.uk/" target="_blank" rel="noopener">hawkeyesecurityltd.co.uk</a><span class="chip">Security</span></div>
+          <div class="project"><a href="https://cshub.in/" target="_blank" rel="noopener">cshub.in</a><span class="chip">Education</span></div>
+          <div class="project"><a href="https://careerreminder.com/" target="_blank" rel="noopener">careerreminder.com</a><span class="chip">Careers</span></div>
+          <div class="project"><a href="https://ardentvisa.com/" target="_blank" rel="noopener">ardentvisa.com</a><span class="chip">Visa</span></div>
+          <div class="project"><a href="https://iniglobex.com/" target="_blank" rel="noopener">amannex.me</a><span class="chip">Portfolio</span></div>
+        </div>
+      </section>
+
+      <aside class="card">
+        <div class="kicker">About</div>
+        <h3 style="margin:8px 0 12px">Divi-first approach</h3>
+        <p class="note">I design, build, and optimize sites with the Divi Builder (v4/5), focusing on maintainable layouts, clean CSS, and fast load times. Comfortable with PHP tweaks, theme builder templates, and fixing tricky UI bugs.</p>
+        <div class="callout" style="margin-top:12px">
+          <strong>How to use this page:</strong><br />
+          Share this single link in your resume. Recruiters can browse every live site in one place.
+        </div>
+      </aside>
+    </main>
+
+    <footer>© <span id="y"></span> Aman — Divi & WordPress Developer</footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
